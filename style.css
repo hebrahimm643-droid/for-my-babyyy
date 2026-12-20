@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff5f2, #f5e6ec, #eee6f5);
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.75);
+    width: 100%;
+    max-width: 420px;
+    padding: 45px 25px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(120, 70, 90, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.heart {
+    font-size: 65px;
+    color: #bd526f;
+    margin-bottom: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+h1 {
+    color: #743e55;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #8d6879;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#yesBtn {
+    background: #a94f6c;
+    color: white;
+    box-shadow: 0 5px 15px rgba(169, 79, 108, 0.25);
+}
+
+#yesBtn:hover {
+    background: #873c56;
+    transform: scale(1.07);
+}
+
+#noBtn {
+    background: #eee3e9;
+    color: #80566a;
+    position: relative;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    button {
+        padding: 14px 25px;
+    }
+}

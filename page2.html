@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>habiby's dayyy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <iframe name="hiddenFrame" style="display:none;" title="hidden"></iframe>
+
+    <main class="container">
+
+        <div class="heart">💕</div>
+
+        <h1>الفرحههههه</h1>
+
+        <p>اختار اليوم</p>
+
+        <div class="buttons">
+
+            <button onclick="chooseDay('الأربع')">الأربع</button>
+
+            <button onclick="chooseDay('الخميس')">الخميس</button>
+
+        </div>
+
+    </main>
+
+    <script>
+        function chooseDay(day) {
+
+            const form = document.createElement("form");
+
+            form.method = "POST";
+            form.action = "https://script.google.com/macros/s/AKfycbyTUw0Vm2yk-_6Znw4UY8SAhXrckwKW7p_SJtkSVaekPW_OGdrtK5xF-IZxC02GBju7UA/exec";
+            form.target = "hiddenFrame";
+
+            const choice = document.createElement("input");
+            choice.type = "hidden";
+            choice.name = "choice";
+            choice.value = "Yes";
+
+            const selectedDay = document.createElement("input");
+            selectedDay.type = "hidden";
+            selectedDay.name = "day";
+            selectedDay.value = day;
+
+            form.appendChild(choice);
+            form.appendChild(selectedDay);
+
+            document.body.appendChild(form);
+
+            form.submit();
+            form.remove();
+
+            setTimeout(function() {
+                window.location.href = "page3.html";
+            }, 3000);
+        }
+    </script>
+
+</body>
+</html>
